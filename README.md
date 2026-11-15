@@ -1,4 +1,4 @@
-﻿# Spor Salonu Takip (Sade Sürüm)
+﻿# Spor Salonu Takip
 
 C# Windows Forms (.NET Framework 4.8) + SQL Server ile basit spor salonu üyelik takibi.
 Basit yüz tanıma ile giriş vardır (Emgu CV kütüphanesi, NuGet'ten otomatik iner).
