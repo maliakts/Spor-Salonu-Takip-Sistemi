@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8E93C777-70E0-43BD-AA80-E1F6E5C79E98}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SporSalonuTakip</RootNamespace>
+    <AssemblyName>SporSalonuTakip</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Data\Veritabani.cs" />
+    <Compile Include="Models\Uye.cs" />
+    <Compile Include="Services\AntrenorServisi.cs" />
+    <Compile Include="Services\KullaniciServisi.cs" />
+    <Compile Include="Services\OdemeServisi.cs" />
+    <Compile Include="Services\PaketServisi.cs" />
+    <Compile Include="Services\RaporServisi.cs" />
+    <Compile Include="Services\UyeServisi.cs" />
+    <Compile Include="Services\YuzServisi.cs" />
+    <Compile Include="Yardimcilar\Gorunum.cs" />
+    <Compile Include="Yardimcilar\Kontrol.cs" />
+    <Compile Include="Yardimcilar\Mesaj.cs" />
+    <Compile Include="Forms\FrmAnaMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmAnaMenu.Designer.cs">
+      <DependentUpon>FrmAnaMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmAntrenorKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmAntrenorKayit.Designer.cs">
+      <DependentUpon>FrmAntrenorKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmAntrenorler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmAntrenorler.Designer.cs">
+      <DependentUpon>FrmAntrenorler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmGiris.Designer.cs">
+      <DependentUpon>FrmGiris.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmOdemeKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmOdemeKayit.Designer.cs">
+      <DependentUpon>FrmOdemeKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmOdemeler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmOdemeler.Designer.cs">
+      <DependentUpon>FrmOdemeler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmOzet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmOzet.Designer.cs">
+      <DependentUpon>FrmOzet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmPaketKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmPaketKayit.Designer.cs">
+      <DependentUpon>FrmPaketKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmPaketler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmPaketler.Designer.cs">
+      <DependentUpon>FrmPaketler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmRaporlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmRaporlar.Designer.cs">
+      <DependentUpon>FrmRaporlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmUyeKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmUyeKayit.Designer.cs">
+      <DependentUpon>FrmUyeKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmUyeler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmUyeler.Designer.cs">
+      <DependentUpon>FrmUyeler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmYuzTanima.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmYuzTanima.Designer.cs">
+      <DependentUpon>FrmYuzTanima.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="Database\SporSalonuDB.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="README.md" />
+    <None Include="haarcascade_frontalface_default.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <!-- Yüz tanıma kütüphanesi (Emgu CV = OpenCV'nin C# sürümü). Visual Studio derlerken otomatik indirir. -->
+  <ItemGroup>
+    <PackageReference Include="Emgu.CV" Version="4.8.1.5350" />
+    <PackageReference Include="Emgu.CV.Bitmap" Version="4.8.1.5350" />
+    <PackageReference Include="Emgu.CV.runtime.windows" Version="4.8.1.5350" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
