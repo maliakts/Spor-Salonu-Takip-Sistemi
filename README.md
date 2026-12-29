@@ -10,9 +10,14 @@ C# Windows Forms ve SQL Server LocalDB ile yapıldı.
 - Üye numarasıyla giriş - çıkış
 
 ## Nasıl çalıştırılır?
-1. `SporSalonuTakip.sln` dosyasını Visual Studio ile açın.
-2. F5'e basın. Veritabanı ilk açılışta kendiliğinden oluşur.
+1. Bilgisayarda Visual Studio ve SQL Server LocalDB kurulu olmalıdır.
+2. `SporSalonuTakip.sln` dosyasını açıp F5'e basın.
 3. Kullanıcı adı: `admin`, şifre: `1234`
+
+## Veritabanı
+Üye, paket, antrenör, ödeme ve giriş - çıkış bilgileri SQL Server'da tutulur.
+Tabloları oluşturan komutlar `Database/SporSalonuDB.sql` dosyasındadır.
+Program açılırken bu dosyayı çalıştırır; var olan kayıtlar korunur.
 
 ## Klasörler
 - `Forms`: ekranlar
