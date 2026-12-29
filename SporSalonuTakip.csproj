@@ -51,7 +51,11 @@
     <Compile Include="Services\PaketServisi.cs" />
     <Compile Include="Services\RaporServisi.cs" />
     <Compile Include="Services\UyeServisi.cs" />
-    <Compile Include="Services\YuzServisi.cs" />
+    <Compile Include="Services\GirisServisi.cs" />
+    <Compile Include="Yardimcilar\Grafikler.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Yardimcilar\Simgeler.cs" />
     <Compile Include="Yardimcilar\Gorunum.cs" />
     <Compile Include="Yardimcilar\Kontrol.cs" />
     <Compile Include="Yardimcilar\Mesaj.cs" />
@@ -84,6 +88,9 @@
     </Compile>
     <Compile Include="Forms\FrmOdemeKayit.Designer.cs">
       <DependentUpon>FrmOdemeKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmGirisCikis.cs">
+      <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\FrmOdemeler.cs">
       <SubType>Form</SubType>
@@ -127,28 +134,22 @@
     <Compile Include="Forms\FrmUyeler.Designer.cs">
       <DependentUpon>FrmUyeler.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\FrmYuzTanima.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\FrmYuzTanima.Designer.cs">
-      <DependentUpon>FrmYuzTanima.cs</DependentUpon>
-    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+    <None Include="Database\OrnekVeri.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Database\OrnekVeriyiSil.sql" />
     <None Include="Database\SporSalonuDB.sql">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="README.md" />
-    <None Include="haarcascade_frontalface_default.xml">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
   </ItemGroup>
-  <!-- Yüz tanıma kütüphanesi (Emgu CV = OpenCV'nin C# sürümü). Visual Studio derlerken otomatik indirir. -->
   <ItemGroup>
-    <PackageReference Include="Emgu.CV" Version="4.8.1.5350" />
-    <PackageReference Include="Emgu.CV.Bitmap" Version="4.8.1.5350" />
-    <PackageReference Include="Emgu.CV.runtime.windows" Version="4.8.1.5350" />
+    <EmbeddedResource Include="Forms\FrmAnaMenu.resx">
+      <DependentUpon>FrmAnaMenu.cs</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

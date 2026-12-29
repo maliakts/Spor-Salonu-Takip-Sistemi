@@ -22,7 +22,7 @@ namespace SporSalonuTakip
         /// <summary>"Emin misiniz?" sorusu. Evet'e basılırsa true döner.</summary>
         public static bool Onayla(string soru)
         {
-            return MesajKutusu.Goster("Onay", soru, Gorunum.Mavi, "?", true) == DialogResult.Yes;
+            return MesajKutusu.Goster("Onay", soru, Gorunum.Yesil, "?", true) == DialogResult.Yes;
         }
 
         /// <summary>Hata mesajını anlaşılır şekilde gösterir.</summary>
@@ -33,7 +33,7 @@ namespace SporSalonuTakip
             var sqlHata = ex as SqlException;
             if (sqlHata != null)
             {
-                if (sqlHata.Number == 547)        // yabancı anahtar (ilişki) hatası
+                if (sqlHata.Number == 547 && sqlHata.Message.Contains("DELETE"))   // silinmek istenen kayıt kullanılıyor
                     metin = "Bu kayıt başka kayıtlarda kullanıldığı için silinemez.\n(Örneğin pakete veya antrenöre bağlı üyeler var.)";
                 else if (sqlHata.Number == 2627 || sqlHata.Number == 2601) // benzersiz alan tekrarı
                     metin = "Bu isimde bir kayıt zaten var.";
@@ -94,7 +94,7 @@ namespace SporSalonuTakip
             int metinYuksekligi = lblMetin.GetPreferredSize(new Size(genislik - 112, 0)).Height;
             int icerik = Math.Max(62 + metinYuksekligi, 80) + 24;
 
-            var pnlAlt = new Panel { Dock = DockStyle.Bottom, Height = 64, BackColor = Color.FromArgb(241, 245, 249) };
+            var pnlAlt = new Panel { Dock = DockStyle.Bottom, Height = 64, BackColor = Color.FromArgb(243, 244, 246) };
 
             Button tamam = ButonYap(soru ? "Evet" : "Tamam", soru ? DialogResult.Yes : DialogResult.OK, true);
             tamam.Location = new Point(genislik - 24 - 100, 14);
@@ -134,11 +134,11 @@ namespace SporSalonuTakip
             {
                 Text = yazi, DialogResult = sonuc, Size = new Size(100, 36),
                 FlatStyle = FlatStyle.Flat, Cursor = Cursors.Hand, UseVisualStyleBackColor = false,
-                BackColor = vurgulu ? Gorunum.Mavi : Color.White,
+                BackColor = vurgulu ? Gorunum.Yesil : Color.White,
                 ForeColor = vurgulu ? Color.White : Color.FromArgb(51, 65, 85)
             };
             buton.FlatAppearance.BorderSize = 0;
-            buton.FlatAppearance.MouseOverBackColor = vurgulu ? Color.FromArgb(29, 78, 216) : Color.FromArgb(226, 232, 240);
+            buton.FlatAppearance.MouseOverBackColor = vurgulu ? Color.FromArgb(21, 128, 61) : Color.FromArgb(226, 232, 240);
             return buton;
         }
     }

@@ -9,8 +9,9 @@ namespace SporSalonuTakip
         public FrmGiris()
         {
             InitializeComponent();
+            Simgeler.Yerlestir(lblSolIkon, "antrenor", System.Drawing.Color.White);
             Gorunum.FormuGuzellestir(this);
-            Gorunum.BaslikDegrade(pnlUst);
+            Gorunum.Yuvarla(lblSolIkon, 18, true, true);
             ActiveControl = txtSifre; // imleç şifre kutusunda başlasın
         }
 

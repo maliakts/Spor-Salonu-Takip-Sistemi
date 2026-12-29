@@ -21,14 +21,14 @@
             System.Windows.Forms.DataGridViewCellStyle dgvUyelerBaslik = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvUyelerSatir = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvUyelerAlternatif = new System.Windows.Forms.DataGridViewCellStyle();
-            dgvUyelerBaslik.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvUyelerBaslik.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvUyelerBaslik.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
-            dgvUyelerBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvUyelerBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvUyelerBaslik.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             dgvUyelerBaslik.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvUyelerSatir.BackColor = System.Drawing.Color.White;
             dgvUyelerSatir.ForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
-            dgvUyelerSatir.SelectionBackColor = System.Drawing.Color.FromArgb(219, 234, 254);
+            dgvUyelerSatir.SelectionBackColor = System.Drawing.Color.FromArgb(220, 252, 231);
             dgvUyelerSatir.SelectionForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
             dgvUyelerSatir.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvUyelerAlternatif.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
@@ -41,7 +41,6 @@
             this.btnYeni = new System.Windows.Forms.Button();
             this.btnDuzenle = new System.Windows.Forms.Button();
             this.btnSil = new System.Windows.Forms.Button();
-            this.btnYuz = new System.Windows.Forms.Button();
             this.pnlAlt = new System.Windows.Forms.Panel();
             this.lblKayitSayisi = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUyeler)).BeginInit();
@@ -88,7 +87,6 @@
             this.pnlUst.Controls.Add(this.btnYeni);
             this.pnlUst.Controls.Add(this.btnDuzenle);
             this.pnlUst.Controls.Add(this.btnSil);
-            this.pnlUst.Controls.Add(this.btnYuz);
             this.pnlUst.Name = "pnlUst";
             this.pnlUst.TabIndex = 1;
             // 
@@ -135,9 +133,9 @@
             // 
             // btnYeni
             // 
-            this.btnYeni.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this.btnYeni.BackColor = System.Drawing.Color.FromArgb(22, 163, 74);
             this.btnYeni.FlatAppearance.BorderSize = 0;
-            this.btnYeni.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(31, 84, 199);
+            this.btnYeni.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(21, 128, 61);
             this.btnYeni.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnYeni.ForeColor = System.Drawing.Color.White;
             this.btnYeni.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -181,22 +179,6 @@
             this.btnSil.TabIndex = 8;
             this.btnSil.Click += new System.EventHandler(this.btnSil_Click);
             // 
-            // btnYuz
-            // 
-            this.btnYuz.BackColor = System.Drawing.Color.FromArgb(124, 58, 237);
-            this.btnYuz.FlatAppearance.BorderSize = 0;
-            this.btnYuz.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(105, 49, 201);
-            this.btnYuz.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnYuz.ForeColor = System.Drawing.Color.White;
-            this.btnYuz.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnYuz.Location = new System.Drawing.Point(910, 12);
-            this.btnYuz.Size = new System.Drawing.Size(140, 36);
-            this.btnYuz.Text = "📷 Yüz Kaydet";
-            this.btnYuz.UseVisualStyleBackColor = false;
-            this.btnYuz.Name = "btnYuz";
-            this.btnYuz.TabIndex = 11;
-            this.btnYuz.Click += new System.EventHandler(this.btnYuz_Click);
-            // 
             // pnlAlt
             // 
             this.pnlAlt.BackColor = System.Drawing.Color.White;
@@ -218,7 +200,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             this.ClientSize = new System.Drawing.Size(950, 600);
             this.Text = "Üyeler";
             this.Controls.Add(this.dgvUyeler);
@@ -247,7 +229,6 @@
         private System.Windows.Forms.Button btnYeni;
         private System.Windows.Forms.Button btnDuzenle;
         private System.Windows.Forms.Button btnSil;
-        private System.Windows.Forms.Button btnYuz;
         private System.Windows.Forms.Panel pnlAlt;
         private System.Windows.Forms.Label lblKayitSayisi;
     }

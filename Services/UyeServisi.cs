@@ -14,7 +14,7 @@ namespace SporSalonuTakip
         public static DataTable Liste(string arama, string durum)
         {
             return Veritabani.Getir(@"
-                SELECT UyeID AS ID, Ad, Soyad, Telefon, PaketAdi AS Paket, AntrenorAdi AS [Antrenör],
+                SELECT UyeID AS ID, (SELECT UyeNo FROM Uyeler x WHERE x.UyeID = vUyeler.UyeID) AS [Üye No], Ad, Soyad, Telefon, PaketAdi AS Paket, AntrenorAdi AS [Antrenör],
                        BaslangicTarihi AS [Başlangıç], BitisTarihi AS [Bitiş], KalanGun AS [Kalan Gün], Durum
                 FROM vUyeler
                 WHERE (AdSoyad LIKE @ara OR Telefon LIKE @ara)
@@ -49,9 +49,12 @@ namespace SporSalonuTakip
                 sql = @"
                     SET XACT_ABORT ON;
                     BEGIN TRAN;
-                        INSERT INTO Uyeler (Ad, Soyad, Telefon, Email, DogumTarihi, Cinsiyet, Adres,
+                        DECLARE @no int;   -- kullanılmayan rastgele 4 haneli üye numarası
+                        WHILE @no IS NULL OR EXISTS (SELECT 1 FROM Uyeler WHERE UyeNo = @no)
+                            SET @no = 1000 + ABS(CHECKSUM(NEWID()) % 9000);
+                        INSERT INTO Uyeler (UyeNo, Ad, Soyad, Telefon, Email, DogumTarihi, Cinsiyet, Adres,
                                             PaketID, AntrenorID, BaslangicTarihi, BitisTarihi, Aktif)
-                        VALUES (@ad, @soyad, @tel, @email, @dogum, @cinsiyet, @adres,
+                        VALUES (@no, @ad, @soyad, @tel, @email, @dogum, @cinsiyet, @adres,
                                 @paket, @antrenor, @baslangic, @bitis, @aktif);
                         SET @id = SCOPE_IDENTITY();   -- yeni eklenen üyenin numarası
                         IF @tutar > 0

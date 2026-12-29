@@ -61,16 +61,6 @@ namespace SporSalonuTakip
             if (e.RowIndex >= 0) btnDuzenle_Click(sender, e);
         }
 
-        /// <summary>Seçili üyenin yüzünü kamera ile kaydeder (yüz ile giriş için).</summary>
-        private void btnYuz_Click(object sender, EventArgs e)
-        {
-            int id = Gorunum.SeciliId(dgvUyeler);
-            if (id == 0) { Mesaj.Uyari("Lütfen listeden bir üye seçin."); return; }
-
-            using (var form = new FrmYuzTanima(id))
-                form.ShowDialog();
-        }
-
         private void btnSil_Click(object sender, EventArgs e)
         {
             int id = Gorunum.SeciliId(dgvUyeler);

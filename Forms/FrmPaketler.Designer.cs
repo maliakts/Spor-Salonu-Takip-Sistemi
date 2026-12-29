@@ -21,14 +21,14 @@
             System.Windows.Forms.DataGridViewCellStyle dgvPaketlerBaslik = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvPaketlerSatir = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvPaketlerAlternatif = new System.Windows.Forms.DataGridViewCellStyle();
-            dgvPaketlerBaslik.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvPaketlerBaslik.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvPaketlerBaslik.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
-            dgvPaketlerBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvPaketlerBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvPaketlerBaslik.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             dgvPaketlerBaslik.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvPaketlerSatir.BackColor = System.Drawing.Color.White;
             dgvPaketlerSatir.ForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
-            dgvPaketlerSatir.SelectionBackColor = System.Drawing.Color.FromArgb(219, 234, 254);
+            dgvPaketlerSatir.SelectionBackColor = System.Drawing.Color.FromArgb(220, 252, 231);
             dgvPaketlerSatir.SelectionForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
             dgvPaketlerSatir.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvPaketlerAlternatif.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
@@ -81,9 +81,9 @@
             // 
             // btnYeni
             // 
-            this.btnYeni.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this.btnYeni.BackColor = System.Drawing.Color.FromArgb(22, 163, 74);
             this.btnYeni.FlatAppearance.BorderSize = 0;
-            this.btnYeni.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(31, 84, 199);
+            this.btnYeni.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(21, 128, 61);
             this.btnYeni.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnYeni.ForeColor = System.Drawing.Color.White;
             this.btnYeni.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -131,7 +131,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             this.ClientSize = new System.Drawing.Size(950, 600);
             this.Text = "Paketler";
             this.Controls.Add(this.dgvPaketler);

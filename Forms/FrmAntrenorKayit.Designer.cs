@@ -147,9 +147,9 @@
             // 
             // btnKaydet
             // 
-            this.btnKaydet.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this.btnKaydet.BackColor = System.Drawing.Color.FromArgb(22, 163, 74);
             this.btnKaydet.FlatAppearance.BorderSize = 0;
-            this.btnKaydet.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(31, 84, 199);
+            this.btnKaydet.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(21, 128, 61);
             this.btnKaydet.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnKaydet.ForeColor = System.Drawing.Color.White;
             this.btnKaydet.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -164,7 +164,7 @@
             // btnIptal
             // 
             this.btnIptal.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnIptal.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.btnIptal.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             this.btnIptal.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(203, 213, 225);
             this.btnIptal.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(226, 232, 240);
             this.btnIptal.Cursor = System.Windows.Forms.Cursors.Hand;

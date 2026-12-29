@@ -21,14 +21,14 @@
             System.Windows.Forms.DataGridViewCellStyle dgvGelirBaslik = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvGelirSatir = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvGelirAlternatif = new System.Windows.Forms.DataGridViewCellStyle();
-            dgvGelirBaslik.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvGelirBaslik.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvGelirBaslik.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
-            dgvGelirBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvGelirBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvGelirBaslik.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             dgvGelirBaslik.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvGelirSatir.BackColor = System.Drawing.Color.White;
             dgvGelirSatir.ForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
-            dgvGelirSatir.SelectionBackColor = System.Drawing.Color.FromArgb(219, 234, 254);
+            dgvGelirSatir.SelectionBackColor = System.Drawing.Color.FromArgb(220, 252, 231);
             dgvGelirSatir.SelectionForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
             dgvGelirSatir.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvGelirAlternatif.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
@@ -36,14 +36,14 @@
             System.Windows.Forms.DataGridViewCellStyle dgvPaketBaslik = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvPaketSatir = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvPaketAlternatif = new System.Windows.Forms.DataGridViewCellStyle();
-            dgvPaketBaslik.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvPaketBaslik.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvPaketBaslik.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
-            dgvPaketBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvPaketBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvPaketBaslik.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             dgvPaketBaslik.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvPaketSatir.BackColor = System.Drawing.Color.White;
             dgvPaketSatir.ForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
-            dgvPaketSatir.SelectionBackColor = System.Drawing.Color.FromArgb(219, 234, 254);
+            dgvPaketSatir.SelectionBackColor = System.Drawing.Color.FromArgb(220, 252, 231);
             dgvPaketSatir.SelectionForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
             dgvPaketSatir.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvPaketAlternatif.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
@@ -161,9 +161,9 @@
             // 
             // btnGoster
             // 
-            this.btnGoster.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this.btnGoster.BackColor = System.Drawing.Color.FromArgb(22, 163, 74);
             this.btnGoster.FlatAppearance.BorderSize = 0;
-            this.btnGoster.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(31, 84, 199);
+            this.btnGoster.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(21, 128, 61);
             this.btnGoster.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnGoster.ForeColor = System.Drawing.Color.White;
             this.btnGoster.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -232,7 +232,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             this.ClientSize = new System.Drawing.Size(950, 600);
             this.Text = "Raporlar";
             this.Controls.Add(this.tabRaporlar);

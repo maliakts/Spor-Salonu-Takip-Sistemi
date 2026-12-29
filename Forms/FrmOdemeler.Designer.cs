@@ -21,14 +21,14 @@
             System.Windows.Forms.DataGridViewCellStyle dgvOdemelerBaslik = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvOdemelerSatir = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dgvOdemelerAlternatif = new System.Windows.Forms.DataGridViewCellStyle();
-            dgvOdemelerBaslik.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvOdemelerBaslik.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvOdemelerBaslik.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
-            dgvOdemelerBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            dgvOdemelerBaslik.SelectionBackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             dgvOdemelerBaslik.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             dgvOdemelerBaslik.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvOdemelerSatir.BackColor = System.Drawing.Color.White;
             dgvOdemelerSatir.ForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
-            dgvOdemelerSatir.SelectionBackColor = System.Drawing.Color.FromArgb(219, 234, 254);
+            dgvOdemelerSatir.SelectionBackColor = System.Drawing.Color.FromArgb(220, 252, 231);
             dgvOdemelerSatir.SelectionForeColor = System.Drawing.Color.FromArgb(30, 41, 59);
             dgvOdemelerSatir.Padding = new System.Windows.Forms.Padding(8, 0, 0, 0);
             dgvOdemelerAlternatif.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
@@ -102,9 +102,9 @@
             // 
             // btnYeni
             // 
-            this.btnYeni.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this.btnYeni.BackColor = System.Drawing.Color.FromArgb(22, 163, 74);
             this.btnYeni.FlatAppearance.BorderSize = 0;
-            this.btnYeni.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(31, 84, 199);
+            this.btnYeni.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(21, 128, 61);
             this.btnYeni.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnYeni.ForeColor = System.Drawing.Color.White;
             this.btnYeni.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -154,7 +154,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
             this.ClientSize = new System.Drawing.Size(950, 600);
             this.Text = "Ödemeler";
             this.Controls.Add(this.dgvOdemeler);

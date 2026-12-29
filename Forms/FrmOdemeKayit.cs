@@ -10,6 +10,7 @@ namespace SporSalonuTakip
         {
             InitializeComponent();
             Gorunum.FormuGuzellestir(this);
+            Gorunum.DialogBasligi(this, "odeme");
         }
 
         private void FrmOdemeKayit_Load(object sender, EventArgs e)
@@ -32,7 +33,7 @@ namespace SporSalonuTakip
         private void btnKaydet_Click(object sender, EventArgs e)
         {
             if (cmbUye.SelectedValue == null) { Mesaj.Uyari("Lütfen bir üye seçin."); return; }
-            if (numTutar.Value <= 0) { Mesaj.Uyari("Tutar 0'dan büyük olmalıdır."); return; }
+            if (Math.Round(numTutar.Value, 2) <= 0) { Mesaj.Uyari("Tutar 0'dan büyük olmalıdır."); return; }
 
             try
             {

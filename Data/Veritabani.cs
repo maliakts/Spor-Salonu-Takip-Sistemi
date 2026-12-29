@@ -50,6 +50,7 @@ namespace SporSalonuTakip
                     {
                         baglanti.Open();
                         KurulumDosyasiniCalistir(baglanti);
+                        OrnekVerileriEkle(baglanti);
                     }
 
                     deneme.InitialCatalog = ayar.InitialCatalog; // SporSalonuDB
@@ -86,6 +87,25 @@ namespace SporSalonuTakip
                     komut.CommandTimeout = 120;
                     komut.ExecuteNonQuery();
                 }
+            }
+        }
+
+        /// <summary>
+        /// Database\OrnekVeri.sql ile sunum için örnek kayıtları (yalnızca bir kez) ekler.
+        /// Eklenemezse program yine açılır, sadece uyarı gösterilir.
+        /// </summary>
+        static void OrnekVerileriEkle(SqlConnection baglanti)
+        {
+            string yol = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Database", "OrnekVeri.sql");
+            if (!File.Exists(yol)) return;
+            try
+            {
+                using (var komut = new SqlCommand(File.ReadAllText(yol), baglanti))
+                    komut.ExecuteNonQuery();
+            }
+            catch (SqlException ex)
+            {
+                Mesaj.Uyari("Örnek veriler eklenemedi: " + ex.Message);
             }
         }
 

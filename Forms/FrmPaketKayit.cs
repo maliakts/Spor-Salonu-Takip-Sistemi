@@ -13,6 +13,7 @@ namespace SporSalonuTakip
         {
             InitializeComponent();
             Gorunum.FormuGuzellestir(this);
+            Gorunum.DialogBasligi(this, "paket");
             this.paketId = paketId;
         }
 
@@ -45,7 +46,7 @@ namespace SporSalonuTakip
         private void btnKaydet_Click(object sender, EventArgs e)
         {
             if (txtAd.Text.Trim() == "") { Mesaj.Uyari("Paket adı boş bırakılamaz."); return; }
-            if (numUcret.Value <= 0) { Mesaj.Uyari("Ücret 0'dan büyük olmalıdır."); return; }
+            if (Math.Round(numUcret.Value, 2) <= 0) { Mesaj.Uyari("Ücret 0'dan büyük olmalıdır."); return; }
 
             try
             {

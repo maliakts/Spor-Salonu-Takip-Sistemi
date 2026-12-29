@@ -13,6 +13,7 @@ namespace SporSalonuTakip
         {
             InitializeComponent();
             Gorunum.FormuGuzellestir(this);
+            Gorunum.DialogBasligi(this, "antrenor");
             this.antrenorId = antrenorId;
         }
 

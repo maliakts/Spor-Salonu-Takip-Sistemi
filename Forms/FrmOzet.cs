@@ -12,6 +12,13 @@ namespace SporSalonuTakip
             InitializeComponent();
             Gorunum.FormuGuzellestir(this);
             Gorunum.KartlariDuzenle(flpKartlar);
+            Gorunum.Yuvarla(pnlTablo, 12, true, true);
+            Simgeler.Yerlestir(lblToplamIkon, "uyeler", System.Drawing.Color.FromArgb(37, 99, 235));
+            Simgeler.Yerlestir(lblAktifIkon, "onay", System.Drawing.Color.FromArgb(22, 163, 74));
+            Simgeler.Yerlestir(lblYakindaIkon, "saat", System.Drawing.Color.FromArgb(217, 119, 6));
+            Simgeler.Yerlestir(lblDolmusIkon, "yasak", System.Drawing.Color.FromArgb(220, 38, 38));
+            Simgeler.Yerlestir(lblGelirIkon, "para", System.Drawing.Color.FromArgb(124, 58, 237));
+            Simgeler.Yerlestir(lblAntrenorIkon, "antrenor", System.Drawing.Color.FromArgb(71, 85, 105));
         }
 
         private void FrmOzet_Load(object sender, EventArgs e)
@@ -29,7 +36,9 @@ namespace SporSalonuTakip
                 lblGelir.Text = Convert.ToDecimal(ozet["BuAyGelir"]).ToString("N2") + " TL";
                 lblAntrenor.Text = ozet["Antrenor"].ToString();
 
-                dgvTakip.DataSource = RaporServisi.TakipEdilecekUyeler();
+                DataTable takip = RaporServisi.TakipEdilecekUyeler();
+                dgvTakip.DataSource = takip;
+                lblKayit.Text = takip.Rows.Count + " kayıt";
             }
             catch (Exception ex)
             {

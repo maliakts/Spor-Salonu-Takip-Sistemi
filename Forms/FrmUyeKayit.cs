@@ -17,6 +17,7 @@ namespace SporSalonuTakip
         {
             InitializeComponent();
             Gorunum.FormuGuzellestir(this);
+            Gorunum.DialogBasligi(this, "kisi");
             this.uyeId = uyeId;
         }
 

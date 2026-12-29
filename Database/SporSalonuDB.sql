@@ -125,19 +125,9 @@ JOIN dbo.Paketler p         ON p.PaketID    = u.PaketID
 LEFT JOIN dbo.Antrenorler a ON a.AntrenorID = u.AntrenorID;
 GO
 
-/* ---------- 6b) YÜZ TANIMA ----------
-   UyeYuzleri: her üyenin 10 adet 100x100 gri yüz fotoğrafı (ham piksel)
-   Girisler  : yüz ile yapılan salon girişleri
+/* ---------- 6b) GİRİŞ - ÇIKIŞ ----------
+   Girisler  : salon giriş - çıkış kayıtları
    Üye silinince bu kayıtlar da silinir (ON DELETE CASCADE). */
-IF OBJECT_ID(N'dbo.UyeYuzleri', N'U') IS NULL
-CREATE TABLE dbo.UyeYuzleri
-(
-    YuzID int IDENTITY(1,1) PRIMARY KEY,
-    UyeID int NOT NULL REFERENCES dbo.Uyeler(UyeID) ON DELETE CASCADE,
-    Resim varbinary(max) NOT NULL
-);
-GO
-
 IF OBJECT_ID(N'dbo.Girisler', N'U') IS NULL
 CREATE TABLE dbo.Girisler
 (
@@ -192,4 +182,18 @@ BEGIN
     SELECT u.UyeID, u.BaslangicTarihi, p.Ucret, N'Nakit', N'Üyelik ödemesi'
     FROM dbo.Uyeler u JOIN dbo.Paketler p ON p.PaketID = u.PaketID;
 END
+GO
+
+/* ---------- GİRİŞ KAYITLARINA ÇIKIŞ SAATİ ---------- */
+IF COL_LENGTH(N'dbo.Girisler', N'CikisTarihi') IS NULL
+    ALTER TABLE dbo.Girisler ADD CikisTarihi datetime NULL;
+GO
+
+/* ---------- ÜYE NUMARASI (giriş - çıkışta kullanılır) ----------
+   Eski üyelerin numarası aynı kalır; yeni üyelere rastgele 4 haneli numara verilir. */
+IF COL_LENGTH(N'dbo.Uyeler', N'UyeNo') IS NULL
+    ALTER TABLE dbo.Uyeler ADD UyeNo int NULL;
+GO
+
+UPDATE dbo.Uyeler SET UyeNo = UyeID WHERE UyeNo IS NULL;
 GO
