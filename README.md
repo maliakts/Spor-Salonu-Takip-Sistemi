@@ -1,28 +1,35 @@
 # Spor Salonu Takip
 
-Spor salonunun üyelerini, ödemelerini ve giriş - çıkışlarını takip eden masaüstü program.
-C# Windows Forms ve SQL Server LocalDB ile yapıldı.
+Spor salonunun üyelerini takip eden masaüstü program.
+C# Windows Forms ve SQL Server ile yapıldı.
 
-## Neler yapar?
-- Üye ekleme, düzenleme, silme ve arama
-- Paket ve antrenör işlemleri
-- Ödeme kaydı ve raporlar
-- Üye numarasıyla giriş - çıkış
-
-## Nasıl çalıştırılır?
-1. Bilgisayarda Visual Studio ve SQL Server LocalDB kurulu olmalıdır.
+## Kurulum
+1. Visual Studio ve SQL Server LocalDB kurulu olmalı.
 2. `SporSalonuTakip.sln` dosyasını açıp F5'e basın.
-3. Kullanıcı adı: `admin`, şifre: `1234`
+3. Kullanıcı adı `admin`, şifre `1234`.
 
-## Veritabanı
-Üye, paket, antrenör, ödeme ve giriş - çıkış bilgileri SQL Server'da tutulur.
-Tabloları oluşturan komutlar `Database/SporSalonuDB.sql` dosyasındadır.
-Program açılırken bu dosyayı çalıştırır; var olan kayıtlar korunur.
+## Özellikler
+- Üye, paket ve antrenör işlemleri
+- Ödeme kaydı
+- Üye numarasıyla giriş - çıkış
+- Raporlar
+
+## Kurallar
+- Üyeliğin bitiş tarihi, paketin süresine göre hesaplanır.
+- Süresi dolan üye giriş yapamaz.
+- Üyesi olan paket veya antrenör silinemez.
+- Üye silinince ödemeleri ve giriş kayıtları da silinir.
 
 ## Klasörler
 - `Forms`: ekranlar
 - `Services`: veritabanı işlemleri
 - `Data`: veritabanı bağlantısı
 - `Models`: üye sınıfı
-- `Yardimcilar`: mesaj kutuları, kontroller ve görünüm
+- `Yardimcilar`: ortak kodlar
 - `Database`: SQL dosyaları
+
+## Program akışı
+Giriş ekranı → Ana menü → Seçilen sayfa
+
+## Tasarım
+Solda menü, sağda seçilen sayfa vardır. Koyu menü ve yeşil butonlar kullanıldı.
